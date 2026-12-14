@@ -1,5 +1,5 @@
-# FidoCat
-FidoNet reader/writer for Android via different web-based interfaces like GoldEd, custom view etc.
+# FidoCat 2.0
+FidoNet editor via web-based interface with different templates like GoldEd for desktops, HotdogEd for Android and iOS
 
 <div align="center">
 
@@ -21,7 +21,12 @@ FidoNet reader/writer for Android via different web-based interfaces like GoldEd
 
 ## Features:
 
-- [x] any Fido-interfaces in one
+- [x] any Fido-interfaces in one via templates
+- [x] offline & online modes
+- [x] Android, iOS & Windows support with standalone apps 
+- [x] web version - working everywhere
+- [x] server based on SQL and jNode
+- [x] lastreads
 - [x] swipe management
 - [x] auto-scale & zoom
 - [x] Русский язык
@@ -40,21 +45,10 @@ FidoNet reader/writer for Android via different web-based interfaces like GoldEd
 <img width="250" height="125" src="./docs/Screenshot_2024-01-23-11-48-44-513_coldcat.wf.jpg" alt="Screenshot_05" title="Screenshot_05">
 
 ### Requirements
-Android v8-18+
+Web browser with JS support
 
 ### Regards
-Nil Alexandrov, 2:5015/46, for idea
-
-Kostantin Kuzov, 2:5019/400, for GoldEd+ and another one custom web-interface
-
-Anton Ryzhkov, 2:5030/1081, for GoldEd hosting
-
-Dmitri Kamenski, 2:5023/24, for wFido hosting
-
-Yuri Myakotin, 2:5020/4441, for custom web-interface
-
-And all the fido-people, who sent bug reports.
+Nil Alexandrov, 2:5015/46, for idea and all the fido-people, who sent bug reports
 
 ### Known problems [fixed]
-- [x] hangs of toasts
-- [ ] some resource refreshes cause the app to freeze
+- [ ] lastreads freeze
