@@ -1,3 +1,4 @@
+# FidoCat 1.0 is over
 # FidoCat 2.0
 FidoNet editor via web-based interface with different templates like GoldEd for desktops, HotdogEd for Android and iOS
 
